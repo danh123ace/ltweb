@@ -1,0 +1,196 @@
+/* Trang tra cứu: form biển số, kết quả vi phạm và phân trang kết quả. */
+
+/* Bố cục form theo grid để các trường không tràn khỏi thẻ trên màn hình desktop. */
+/* Áp dụng cho .search-form: lưới form tra cứu gồm biển số, loại xe và nút tìm. */
+.search-form {
+  display: grid;
+  grid-template-columns: minmax(0,1.2fr) minmax(0,1fr) minmax(150px,.65fr);
+  gap: 16px;
+  align-items: end;
+  min-width: 0;
+}
+
+/* Áp dụng cho .search-field,.search-action: ô nhập liệu hoặc danh sách chọn trong form tra cứu. */
+.search-field,.search-action {
+  min-width: 0;
+}
+
+/* Áp dụng cho .search-field .form-control,.search-field .form-select,.search-action .search-button: ô nhập liệu hoặc danh sách chọn trong form tra cứu. */
+.search-field .form-control,.search-field .form-select,.search-action .search-button {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Áp dụng cho .search-action: vùng chứa nút gửi form tra cứu. */
+.search-action {
+  display: flex;
+  align-items: end;
+}
+
+/* Áp dụng cho .result-pagination: thanh phân trang kết quả tra cứu. */
+.result-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 2px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Áp dụng cho .pagination-links: thanh phân trang kết quả tra cứu. */
+.pagination-links {
+  display: flex;
+  gap: 8px;
+}
+
+/* Áp dụng cho .pagination-links .page-link: thanh phân trang kết quả tra cứu. */
+.pagination-links .page-link {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 7px 12px;
+  color: var(--blue);
+  text-decoration: none;
+  background: #fff;
+}
+
+/* Áp dụng cho .pagination-links .page-link:hover: thanh phân trang kết quả tra cứu. */
+.pagination-links .page-link:hover {
+  background: #edf5fb;
+}
+
+@media(max-width:991.98px) {
+/* Áp dụng cho .search-form: lưới form tra cứu gồm biển số, loại xe và nút tìm. */
+  .search-form {
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  }
+
+/* Áp dụng cho .search-action: vùng chứa nút gửi form tra cứu. */
+  .search-action {
+    grid-column: 1/-1;
+  }
+
+/* Áp dụng cho .search-action .search-button: vùng chứa nút gửi form tra cứu. */
+  .search-action .search-button {
+    width: 100%;
+  }
+
+}
+
+@media(max-width:575.98px) {
+/* Áp dụng cho .search-form: lưới form tra cứu gồm biển số, loại xe và nút tìm. */
+  .search-form {
+    grid-template-columns: minmax(0,1fr);
+    gap: 13px;
+  }
+
+/* Áp dụng cho .search-action: vùng chứa nút gửi form tra cứu. */
+  .search-action {
+    grid-column: auto;
+  }
+
+/* Áp dụng cho .result-pagination: thanh phân trang kết quả tra cứu. */
+  .result-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}
+
+/* Khung kết quả tra cứu theo mẫu: nhấn mạnh trạng thái bằng đỏ và xanh dịu. */
+/* Áp dụng cho .results-heading: tiêu đề khu vực kết quả tra cứu. */
+.results-heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 2px 0 12px;
+  text-align: center;
+}
+
+/* Áp dụng cho .results-heading h2: tiêu đề khu vực kết quả tra cứu. */
+.results-heading h2 {
+  margin: 0;
+  color: #b02e2a;
+  font-family: system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.4;
+  text-rendering: optimizeLegibility;
+}
+
+/* Áp dụng cho .results-heading .result-count: tiêu đề khu vực kết quả tra cứu. */
+.results-heading .result-count {
+  font-family: system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+
+/* Áp dụng cho .success-panel: khung thông báo tra cứu thành công. */
+.success-panel {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 18px 13px 10px;
+  border: 1px solid #b8ddca;
+  border-radius: 9px;
+  background: #f7fdf9;
+  text-align: center;
+  color: #25764c;
+}
+
+/* Áp dụng cho .success-panel .success-check: khung thông báo tra cứu thành công. */
+.success-panel .success-check {
+  width: 26px;
+  height: 26px;
+  margin: 0 auto 14px;
+  background: #55b38b;
+  color: #fff;
+}
+
+/* Áp dụng cho .success-panel h3: khung thông báo tra cứu thành công. */
+.success-panel h3 {
+  margin: 0 0 12px;
+  color: #ad2f2a;
+  font-family: Georgia,"Times New Roman",serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* Áp dụng cho .searched-plate: thành phần .searched-plate trên giao diện website. */
+.searched-plate {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  color: #a8322d;
+  font-weight: 650;
+}
+
+/* Áp dụng cho .searched-plate strong: thành phần .searched-plate strong trên giao diện website. */
+.searched-plate strong {
+  padding: 4px 9px;
+  border: 1px solid #d5dfe7;
+  border-radius: 5px;
+  background: #fff;
+  color: #172638;
+  font-size: 14px;
+  letter-spacing: .04em;
+}
+
+/* Áp dụng cho .success-detail: khung thông báo tra cứu thành công. */
+.success-detail {
+  margin: 2px 0 10px;
+  color: #34825a;
+  font-weight: 650;
+}
+
+/* Áp dụng cho .success-message: khung thông báo tra cứu thành công. */
+.success-message {
+  margin-top: 10px;
+  padding: 6px 10px;
+  border: 1px solid #f0d8d6;
+  border-radius: 5px;
+  background: #fff;
+  color: #34825a;
+  font-size: 12px;
+  font-weight: 650;
+}

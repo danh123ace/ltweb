@@ -1,0 +1,1064 @@
+/* Giao diện dashboard User/Admin: header, thống kê, hồ sơ và bảng quản trị. */
+
+/* Dashboard cho khu vực User và Admin. */
+/* Áp dụng cho .dashboard-site-header: thanh header của khu vực User/Admin. */
+.dashboard-site-header {
+  background: #0e172b;
+  border-bottom: 1px solid #202a3e;
+  color: #fff;
+}
+
+/* Áp dụng cho .dashboard-header-inner: khung chứa logo, điều hướng và tài khoản trên header. */
+.dashboard-header-inner {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1420px;
+  min-height: 64px;
+  height: auto;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+/* Áp dụng cho .dashboard-header-inner .dashboard-brand: cụm logo và tên thương hiệu trong header dashboard. */
+.dashboard-header-inner .dashboard-brand {
+  min-height: 64px;
+  gap: 11px;
+  color: #fff;
+}
+
+/* Áp dụng cho .dashboard-brand .brand-mark: ô biểu tượng GT của thương hiệu. */
+.dashboard-brand .brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #1769e0;
+  box-shadow: 0 4px 12px #1265dc35;
+}
+
+/* Áp dụng cho .dashboard-brand .brand-copy strong: tên thương hiệu cạnh biểu tượng GT. */
+.dashboard-brand .brand-copy strong {
+  font-size: 16px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #fff;
+}
+
+/* Áp dụng cho .dashboard-top-nav: các liên kết điều hướng đầu trang. */
+.dashboard-top-nav {
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+/* Áp dụng cho .dashboard-top-nav a: các liên kết điều hướng đầu trang. */
+.dashboard-top-nav a {
+  color: #d5deeb!important;
+}
+
+/* Áp dụng cho .dashboard-top-nav a.dashboard-search: các liên kết điều hướng đầu trang. */
+.dashboard-top-nav a.dashboard-search {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: transparent!important;
+  color: #d5deeb!important;
+  font-size: 13px;
+}
+
+/* Áp dụng cho .dashboard-top-nav a.active: các liên kết điều hướng đầu trang. */
+.dashboard-top-nav a.active {
+  background: #1d2a42!important;
+  color: #fff!important;
+}
+
+/* Áp dụng cho .dashboard-user: tên tài khoản đang đăng nhập. */
+.dashboard-user {
+  padding: 0 7px;
+  color: #aab7ca;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Áp dụng cho .dashboard-top-nav .nav-logout button: các liên kết điều hướng đầu trang. */
+.dashboard-top-nav .nav-logout button {
+  padding: 7px 11px;
+  border: 1px solid #e0e7f0;
+  border-radius: 7px;
+  background: #fff;
+  color: #18243a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Áp dụng cho .dashboard-top-nav .nav-logout button:hover: các liên kết điều hướng đầu trang. */
+.dashboard-top-nav .nav-logout button:hover {
+  background: #eef3fa;
+}
+
+/* Áp dụng cho .dashboard-page: khung bố cục trang dashboard. */
+.dashboard-page {
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 22px 24px 44px;
+}
+
+/* Áp dụng cho .dashboard-shell: khung bố cục trang dashboard. */
+.dashboard-shell {
+  display: grid;
+  grid-template-columns: 220px minmax(0,1fr);
+  gap: 26px;
+  align-items: start;
+}
+
+/* Áp dụng cho .dashboard-sidebar: thanh menu bên của dashboard. */
+.dashboard-sidebar {
+  position: sticky;
+  top: 18px;
+  min-height: calc(100vh - 130px);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 14px 0;
+}
+
+/* Áp dụng cho .sidebar-caption: thanh menu bên của dashboard. */
+.sidebar-caption {
+  margin: 0 8px 8px;
+  color: #99a8b6;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+/* Áp dụng cho .sidebar-link: thanh menu bên của dashboard. */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 12px;
+  border-radius: 9px;
+  color: #5a6d7e;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+/* Áp dụng cho .sidebar-link:hover,.sidebar-link.active: thanh menu bên của dashboard. */
+.sidebar-link:hover,.sidebar-link.active {
+  background: #e1efff;
+  color: #1766bd;
+}
+
+/* Áp dụng cho .sidebar-link>span: thanh menu bên của dashboard. */
+.sidebar-link>span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 8px;
+}
+
+/* Áp dụng cho .sidebar-count: thanh menu bên của dashboard. */
+.sidebar-count {
+  min-width: 21px;
+  padding: 2px 6px;
+  border-radius: 20px;
+  background: #fff1d7;
+  color: #94620b;
+  text-align: center;
+  font-size: 10px;
+}
+
+/* Áp dụng cho .sidebar-help: thanh menu bên của dashboard. */
+.sidebar-help {
+  margin-top: auto;
+  padding: 14px;
+  border: 1px solid #cfe1f5;
+  border-radius: 11px;
+  background: #eef6ff;
+  color: #355a7c;
+  font-size: 12px;
+}
+
+/* Áp dụng cho .sidebar-help strong: thanh menu bên của dashboard. */
+.sidebar-help strong {
+  color: #24486a;
+}
+
+/* Áp dụng cho .sidebar-help p: thanh menu bên của dashboard. */
+.sidebar-help p {
+  margin: 6px 0;
+  color: #6b8093;
+  line-height: 1.5;
+}
+
+/* Áp dụng cho .sidebar-help a,.panel-link: thanh menu bên của dashboard. */
+.sidebar-help a,.panel-link {
+  color: #1769aa;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+/* Áp dụng cho .dashboard-main: vùng nội dung chính của dashboard. */
+.dashboard-main {
+  min-width: 0;
+}
+
+/* Áp dụng cho .dashboard-heading: tiêu đề trang dashboard. */
+.dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin: 6px 0 22px;
+}
+
+/* Áp dụng cho .dashboard-kicker: thành phần .dashboard-kicker trên giao diện website. */
+.dashboard-kicker {
+  color: #2871bd;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+/* Áp dụng cho .dashboard-heading h2: tiêu đề trang dashboard. */
+.dashboard-heading h2 {
+  margin: 5px 0;
+  font-size: 27px;
+  font-weight: 750;
+  color: #1c3044;
+}
+
+/* Áp dụng cho .dashboard-heading p: tiêu đề trang dashboard. */
+.dashboard-heading p {
+  margin: 0;
+  color: #768797;
+  font-size: 13px;
+}
+
+/* Áp dụng cho .dashboard-heading .btn: tiêu đề trang dashboard. */
+.dashboard-heading .btn {
+  white-space: nowrap;
+}
+
+/* Áp dụng cho .metric-grid: thẻ và nội dung thống kê dashboard. */
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+/* Áp dụng cho .admin-metrics: thẻ và nội dung thống kê dashboard. */
+.admin-metrics {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+}
+
+/* Áp dụng cho .metric-card: thẻ và nội dung thống kê dashboard. */
+.metric-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid #e1e8ef;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 5px 18px #193b5d08;
+}
+
+/* Áp dụng cho .metric-card>div: thẻ và nội dung thống kê dashboard. */
+.metric-card>div {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+/* Áp dụng cho .metric-icon: thẻ và nội dung thống kê dashboard. */
+.metric-icon {
+  width: 39px;
+  height: 39px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+/* Áp dụng cho .metric-icon.blue: thẻ và nội dung thống kê dashboard. */
+.metric-icon.blue {
+  background: #e2f0ff;
+  color: #1769aa;
+}
+
+/* Áp dụng cho .metric-icon.purple: thẻ và nội dung thống kê dashboard. */
+.metric-icon.purple {
+  background: #e8eaff;
+  color: #5666bd;
+}
+
+/* Áp dụng cho .metric-icon.red: thẻ và nội dung thống kê dashboard. */
+.metric-icon.red {
+  background: #ffebeb;
+  color: #c54444;
+}
+
+/* Áp dụng cho .metric-icon.amber: thẻ và nội dung thống kê dashboard. */
+.metric-icon.amber {
+  background: #fff1dc;
+  color: #a96b11;
+}
+
+/* Áp dụng cho .metric-icon.green: thẻ và nội dung thống kê dashboard. */
+.metric-icon.green {
+  background: #e1f8ec;
+  color: #188351;
+}
+
+/* Áp dụng cho .metric-label: thẻ và nội dung thống kê dashboard. */
+.metric-label {
+  color: #8593a1;
+  font-size: 11px;
+}
+
+/* Áp dụng cho .metric-card strong: thẻ và nội dung thống kê dashboard. */
+.metric-card strong {
+  color: #1d3044;
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+/* Áp dụng cho .metric-card strong.metric-money: thẻ và nội dung thống kê dashboard. */
+.metric-card strong.metric-money {
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+/* Áp dụng cho .metric-card small: thẻ và nội dung thống kê dashboard. */
+.metric-card small {
+  color: #9aa7b3;
+  font-size: 10px;
+}
+
+/* Áp dụng cho .dashboard-panels: biểu đồ và bảng tóm tắt dashboard. */
+.dashboard-panels {
+  display: grid;
+  grid-template-columns: minmax(0,1.6fr) minmax(280px,.9fr);
+  gap: 17px;
+  margin: 18px 0 27px;
+}
+
+/* Áp dụng cho .dashboard-panel: biểu đồ và bảng tóm tắt dashboard. */
+.dashboard-panel {
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid #e1e8ef;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 5px 18px #193b5d08;
+}
+
+/* Áp dụng cho .dashboard-panel h3: biểu đồ và bảng tóm tắt dashboard. */
+.dashboard-panel h3 {
+  margin: 0;
+  color: #293d50;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Áp dụng cho .panel-subtitle: thành phần .panel-subtitle trên giao diện website. */
+.panel-subtitle {
+  margin: 5px 0 16px;
+  color: #99a5b1;
+  font-size: 11px;
+}
+
+/* Áp dụng cho .monthly-chart: biểu đồ và bảng tóm tắt dashboard. */
+.monthly-chart {
+  display: grid;
+  gap: 11px;
+}
+
+/* Áp dụng cho .month-row: biểu đồ và bảng tóm tắt dashboard. */
+.month-row {
+  display: grid;
+  grid-template-columns: 53px minmax(0,1fr) 24px;
+  align-items: center;
+  gap: 9px;
+  color: #8190a0;
+  font-size: 10px;
+}
+
+/* Áp dụng cho .month-row strong: biểu đồ và bảng tóm tắt dashboard. */
+.month-row strong {
+  text-align: right;
+  color: #556a7e;
+  font-size: 10px;
+}
+
+/* Áp dụng cho .bar-track,.distribution-track: biểu đồ và bảng tóm tắt dashboard. */
+.bar-track,.distribution-track {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #edf2f6;
+}
+
+/* Áp dụng cho .bar-track i: biểu đồ và bảng tóm tắt dashboard. */
+.bar-track i {
+  display: block;
+  height: 100%;
+  min-width: 2px;
+  border-radius: 10px;
+  background: linear-gradient(90deg,#337de0,#62a1f1);
+}
+
+/* Áp dụng cho .distribution-item: biểu đồ và bảng tóm tắt dashboard. */
+.distribution-item {
+  margin: 16px 0;
+}
+
+/* Áp dụng cho .distribution-item>div:first-child: biểu đồ và bảng tóm tắt dashboard. */
+.distribution-item>div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 7px;
+  color: #687b8c;
+  font-size: 11px;
+}
+
+/* Áp dụng cho .distribution-item strong: biểu đồ và bảng tóm tắt dashboard. */
+.distribution-item strong {
+  color: #283c50;
+}
+
+/* Áp dụng cho .legend-dot,.attention-dot: biểu đồ và bảng tóm tắt dashboard. */
+.legend-dot,.attention-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 7px;
+  border-radius: 50%;
+}
+
+/* Áp dụng cho .green: thành phần .green trên giao diện website. */
+.green {
+  background: #19ad76;
+}
+
+/* Áp dụng cho .amber: thành phần .amber trên giao diện website. */
+.amber {
+  background: #f2a12e;
+}
+
+/* Áp dụng cho .gray: thành phần .gray trên giao diện website. */
+.gray {
+  background: #98a4b1;
+}
+
+/* Áp dụng cho .red: thành phần .red trên giao diện website. */
+.red {
+  background: #de5a59;
+}
+
+/* Áp dụng cho .distribution-track i: biểu đồ và bảng tóm tắt dashboard. */
+.distribution-track i {
+  display: block;
+  height: 100%;
+  border-radius: 10px;
+}
+
+/* Áp dụng cho .distribution-track i.green: biểu đồ và bảng tóm tắt dashboard. */
+.distribution-track i.green {
+  background: #19ad76;
+}
+
+/* Áp dụng cho .distribution-track i.amber: biểu đồ và bảng tóm tắt dashboard. */
+.distribution-track i.amber {
+  background: #f2a12e;
+}
+
+/* Áp dụng cho .distribution-track i.gray: biểu đồ và bảng tóm tắt dashboard. */
+.distribution-track i.gray {
+  background: #98a4b1;
+}
+
+/* Áp dụng cho .attention-item: biểu đồ và bảng tóm tắt dashboard. */
+.attention-item {
+  display: flex;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf1f4;
+}
+
+/* Áp dụng cho .attention-item strong,.attention-item small: biểu đồ và bảng tóm tắt dashboard. */
+.attention-item strong,.attention-item small {
+  display: block;
+}
+
+/* Áp dụng cho .attention-item strong: biểu đồ và bảng tóm tắt dashboard. */
+.attention-item strong {
+  color: #354b60;
+  font-size: 12px;
+}
+
+/* Áp dụng cho .attention-item small: biểu đồ và bảng tóm tắt dashboard. */
+.attention-item small {
+  margin-top: 4px;
+  color: #8997a4;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Áp dụng cho .attention-dot: biểu đồ và bảng tóm tắt dashboard. */
+.attention-dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  margin-top: 4px;
+}
+
+/* Áp dụng cho .dashboard-empty: thành phần .dashboard-empty trên giao diện website. */
+.dashboard-empty {
+  padding: 15px 0;
+  color: #7e8f9e;
+  font-size: 12px;
+}
+
+/* Áp dụng cho .dashboard-panel .panel-link: biểu đồ và bảng tóm tắt dashboard. */
+.dashboard-panel .panel-link {
+  display: inline-block;
+  margin-top: 13px;
+}
+
+/* Áp dụng cho .dashboard-records: tiêu đề, bộ đếm và công cụ danh sách hồ sơ. */
+.dashboard-records {
+  scroll-margin-top: 16px;
+}
+
+/* Áp dụng cho .records-heading: tiêu đề, bộ đếm và công cụ danh sách hồ sơ. */
+.records-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 15px;
+  margin: 0 0 13px;
+}
+
+/* Áp dụng cho .records-heading h2: tiêu đề, bộ đếm và công cụ danh sách hồ sơ. */
+.records-heading h2 {
+  margin: 4px 0 0;
+  color: #24394d;
+  font-size: 20px;
+  font-weight: 750;
+}
+
+/* Áp dụng cho .records-count: tiêu đề, bộ đếm và công cụ danh sách hồ sơ. */
+.records-count {
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #e8f2fa;
+  color: #145b91;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Áp dụng cho .admin-list-tools: tiêu đề, bộ đếm và công cụ danh sách hồ sơ. */
+.admin-list-tools {
+  padding: 17px 20px;
+  margin-bottom: 14px!important;
+}
+
+/* Áp dụng cho .admin-list-tools .case-heading: tiêu đề, bộ đếm và công cụ danh sách hồ sơ. */
+.admin-list-tools .case-heading {
+  margin-bottom: 0;
+}
+
+/* Áp dụng cho .admin-list-tools h2: tiêu đề, bộ đếm và công cụ danh sách hồ sơ. */
+.admin-list-tools h2 {
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+/* Áp dụng cho .admin-list-tools p: tiêu đề, bộ đếm và công cụ danh sách hồ sơ. */
+.admin-list-tools p {
+  font-size: 11px;
+}
+
+/* Áp dụng cho .admin-list-tools .admin-filter: tiêu đề, bộ đếm và công cụ danh sách hồ sơ. */
+.admin-list-tools .admin-filter {
+  margin-top: 12px;
+}
+
+/* Áp dụng cho .dashboard-shell: khung bố cục trang dashboard. */
+.dashboard-shell {
+  display: block;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* Áp dụng cho .dashboard-sidebar: thanh menu bên của dashboard. */
+.dashboard-sidebar {
+  display: none!important;
+}
+
+/* Áp dụng cho .dashboard-page: khung bố cục trang dashboard. */
+.dashboard-page {
+  max-width: 1420px;
+}
+
+/* Áp dụng cho .dashboard-site-header .header-inner: thanh header của khu vực User/Admin. */
+.dashboard-site-header .header-inner {
+  min-height: 64px;
+}
+
+/* Áp dụng cho .dashboard-main: vùng nội dung chính của dashboard. */
+.dashboard-main {
+  width: 100%;
+}
+
+/* Áp dụng cho .profile-section: khu vực thông báo trong hồ sơ User. */
+.profile-section {
+  margin: 0 0 18px;
+  border: 1px solid #e2e8ef;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 3px 12px #1b33490a;
+  overflow: hidden;
+}
+
+/* Áp dụng cho .profile-section-heading: tiêu đề một khu vực nội dung. */
+.profile-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 18px;
+  border-bottom: 1px solid #e8edf2;
+}
+
+/* Áp dụng cho .profile-section-heading h2: tiêu đề một khu vực nội dung. */
+.profile-section-heading h2 {
+  margin: 0;
+  color: #263a4e;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* Áp dụng cho .profile-section-heading .dashboard-kicker: tiêu đề một khu vực nội dung. */
+.profile-section-heading .dashboard-kicker {
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* Áp dụng cho .notification-count: khu vực thông báo trong hồ sơ User. */
+.notification-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+  margin-left: 5px;
+  padding: 0 6px;
+  border-radius: 7px;
+  background: #ffebeb;
+  color: #b64b4b;
+  font-size: 12px;
+}
+
+/* Áp dụng cho .user-notification: khu vực thông báo trong hồ sơ User. */
+.user-notification {
+  display: flex;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid #edf1f4;
+  background: #fbfcfd;
+}
+
+/* Áp dụng cho .user-notification:last-child: khu vực thông báo trong hồ sơ User. */
+.user-notification:last-child {
+  border-bottom: 0;
+}
+
+/* Áp dụng cho .user-notification>div: khu vực thông báo trong hồ sơ User. */
+.user-notification>div {
+  min-width: 0;
+}
+
+/* Áp dụng cho .user-notification strong: khu vực thông báo trong hồ sơ User. */
+.user-notification strong {
+  color: #35495d;
+  font-size: 13px;
+}
+
+/* Áp dụng cho .user-notification p: khu vực thông báo trong hồ sơ User. */
+.user-notification p {
+  margin: 3px 0;
+  color: #53677b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Áp dụng cho .user-notification small: khu vực thông báo trong hồ sơ User. */
+.user-notification small {
+  color: #8c99a5;
+  font-size: 10px;
+}
+
+/* Áp dụng cho .notification-mark: khu vực thông báo trong hồ sơ User. */
+.notification-mark {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: #758ba0;
+}
+
+/* Áp dụng cho .notification-mark.warning: khu vực thông báo trong hồ sơ User. */
+.notification-mark.warning {
+  background: #e5a334;
+}
+
+/* Áp dụng cho .notification-mark.danger: khu vực thông báo trong hồ sơ User. */
+.notification-mark.danger {
+  background: #d84d55;
+}
+
+/* Áp dụng cho .notification-mark.success: khu vực thông báo trong hồ sơ User. */
+.notification-mark.success {
+  background: #1ba879;
+}
+
+/* Áp dụng cho .profile-empty: thành phần .profile-empty trên giao diện website. */
+.profile-empty {
+  padding: 18px;
+  color: #81909e;
+  font-size: 13px;
+}
+
+/* Áp dụng cho .vehicle-grid: thẻ phương tiện trong hồ sơ User. */
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 12px;
+  padding: 15px 18px;
+}
+
+/* Áp dụng cho .vehicle-card: thẻ phương tiện trong hồ sơ User. */
+.vehicle-card {
+  padding: 15px;
+  border: 1px solid #e2e8ee;
+  border-radius: 10px;
+  background: #fff;
+}
+
+/* Áp dụng cho .plate-tag: nhãn biển số phương tiện. */
+.plate-tag {
+  display: inline-block;
+  padding: 5px 9px;
+  border: 2px solid #415266;
+  border-radius: 5px;
+  background: #fff;
+  color: #25364a;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+
+/* Áp dụng cho .small-plate: thành phần .small-plate trên giao diện website. */
+.small-plate {
+  padding: 4px 7px;
+  border-width: 1px;
+  font-size: 11px;
+}
+
+/* Áp dụng cho .vehicle-card h3: thẻ phương tiện trong hồ sơ User. */
+.vehicle-card h3 {
+  margin: 15px 0 3px;
+  color: #33485d;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Áp dụng cho .vehicle-card p: thẻ phương tiện trong hồ sơ User. */
+.vehicle-card p {
+  margin: 0;
+  color: #8694a1;
+  font-size: 12px;
+}
+
+/* Áp dụng cho .complaint-history-card: nội dung khiếu nại và phản hồi. */
+.complaint-history-card {
+  padding: 15px 18px;
+  border-bottom: 1px solid #edf1f4;
+}
+
+/* Áp dụng cho .complaint-history-card:last-child: nội dung khiếu nại và phản hồi. */
+.complaint-history-card:last-child {
+  border-bottom: 0;
+}
+
+/* Áp dụng cho .complaint-history-heading: nội dung khiếu nại và phản hồi. */
+.complaint-history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 11px;
+}
+
+/* Áp dụng cho .complaint-history-heading>div: nội dung khiếu nại và phản hồi. */
+.complaint-history-heading>div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #30465b;
+  font-size: 13px;
+}
+
+/* Áp dụng cho .complaint-history-card>p: nội dung khiếu nại và phản hồi. */
+.complaint-history-card>p {
+  margin: 7px 0;
+  color: #53677b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Áp dụng cho .complaint-response: nội dung khiếu nại và phản hồi. */
+.complaint-response {
+  margin-top: 10px;
+  padding: 11px 13px;
+  border: 1px solid #cfe0f7;
+  border-radius: 8px;
+  background: #eef5ff;
+  color: #435b74;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Áp dụng cho .complaint-response.rejected: nội dung khiếu nại và phản hồi. */
+.complaint-response.rejected {
+  border-color: #f1b8bd;
+  background: #fbe0e2;
+  color: #743b40;
+}
+
+/* Áp dụng cho .payment-box: khu vực chọn và xác nhận thanh toán. */
+.payment-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 14px;
+  padding: 13px 15px;
+  border: 1px solid #bfe5ce;
+  border-radius: 9px;
+  background: #f4fbf6;
+}
+
+/* Áp dụng cho .payment-box>div: khu vực chọn và xác nhận thanh toán. */
+.payment-box>div {
+  display: grid;
+  gap: 3px;
+}
+
+/* Áp dụng cho .payment-box>div strong: khu vực chọn và xác nhận thanh toán. */
+.payment-box>div strong {
+  color: #24623e;
+  font-size: 13px;
+}
+
+/* Áp dụng cho .payment-box>div small: khu vực chọn và xác nhận thanh toán. */
+.payment-box>div small {
+  color: #73877a;
+  font-size: 11px;
+}
+
+/* Áp dụng cho .payment-box form: khu vực chọn và xác nhận thanh toán. */
+.payment-box form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Áp dụng cho .payment-box .form-select: nhãn và trường nhập liệu của biểu mẫu. */
+.payment-box .form-select {
+  min-height: 34px;
+  max-width: 220px;
+  font-size: 11px;
+}
+
+@media(max-width:575.98px) {
+/* Áp dụng cho .payment-box,.payment-box form: khu vực chọn và xác nhận thanh toán. */
+  .payment-box,.payment-box form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+/* Áp dụng cho .payment-box form .form-select,.payment-box form .btn: nhãn và trường nhập liệu của biểu mẫu. */
+  .payment-box form .form-select,.payment-box form .btn {
+    max-width: none;
+    width: 100%;
+  }
+
+}
+
+/* Áp dụng cho .status-rejected: nhãn trạng thái xử lý hoặc thanh toán. */
+.status-rejected {
+  background: #fde6e7;
+  color: #a84249;
+}
+
+/* Áp dụng cho .profile-history-heading: thành phần .profile-history-heading trên giao diện website. */
+.profile-history-heading {
+  margin: 0 0 12px;
+}
+
+/* Áp dụng cho .dashboard-table: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.dashboard-table {
+  min-width: 760px;
+  border-color: #e7edf2;
+  font-size: 12px;
+}
+
+/* Áp dụng cho .dashboard-table thead th: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.dashboard-table thead th {
+  padding: 12px 11px;
+  background: #f7f9fb;
+  color: #81909d;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Áp dụng cho .dashboard-table tbody td: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.dashboard-table tbody td {
+  padding: 12px 11px;
+  vertical-align: middle;
+  color: #506274;
+}
+
+/* Áp dụng cho .dashboard-table tbody tr:last-child td: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.dashboard-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Áp dụng cho .admin-table-section: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.admin-table-section {
+  margin-bottom: 18px;
+  border: 1px solid #e2e8ef;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+
+/* Áp dụng cho .admin-table-section .profile-section-heading: tiêu đề một khu vực nội dung. */
+.admin-table-section .profile-section-heading {
+  border-bottom: 1px solid #e8edf2;
+}
+
+/* Áp dụng cho .admin-table-section .table-responsive: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.admin-table-section .table-responsive {
+  padding: 0 0 1px;
+}
+
+/* Áp dụng cho .table-subline: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.table-subline {
+  display: block;
+  margin-top: 3px;
+  color: #8997a4;
+  font-size: 10px;
+}
+
+/* Áp dụng cho .reference-code: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.reference-code {
+  color: #b24e80;
+  font-family: ui-monospace,Consolas,monospace;
+  font-size: 10px;
+}
+
+/* Áp dụng cho .overdue-text: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.overdue-text {
+  color: #cf555b;
+}
+
+/* Áp dụng cho .metric-accent-blue: thẻ và nội dung thống kê dashboard. */
+.metric-accent-blue {
+  border-top: 3px solid #2d72dd;
+}
+
+/* Áp dụng cho .metric-accent-green: thẻ và nội dung thống kê dashboard. */
+.metric-accent-green {
+  border-top: 3px solid #20aa78;
+}
+
+/* Áp dụng cho .metric-accent-amber: thẻ và nội dung thống kê dashboard. */
+.metric-accent-amber {
+  border-top: 3px solid #ed9c24;
+}
+
+/* Áp dụng cho .metric-accent-red: thẻ và nội dung thống kê dashboard. */
+.metric-accent-red {
+  border-top: 3px solid #dd5555;
+}
+
+/* Áp dụng cho .metric-accent-gray: thẻ và nội dung thống kê dashboard. */
+.metric-accent-gray {
+  border-top: 3px solid #98a4b1;
+}
+
+/* Áp dụng cho .admin-metrics: thẻ và nội dung thống kê dashboard. */
+.admin-metrics {
+  grid-template-columns: repeat(5,minmax(0,1fr));
+}
+
+/* Áp dụng cho .admin-metrics .metric-card: thẻ và nội dung thống kê dashboard. */
+.admin-metrics .metric-card {
+  min-height: 94px;
+  align-items: center;
+  padding: 16px;
+}
+
+/* Áp dụng cho .admin-metrics .metric-card strong: thẻ và nội dung thống kê dashboard. */
+.admin-metrics .metric-card strong {
+  font-size: 22px;
+}
+
+/* Áp dụng cho .admin-table-section .table-responsive: bảng vi phạm, giao dịch và thông tin trạng thái. */
+.admin-table-section .table-responsive {
+  overflow-x: auto;
+}
+
+/* Áp dụng cho .dashboard-pagination: các nút chuyển trang. */
+.dashboard-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0 22px;
+}
+
+/* Áp dụng cho .dashboard-pagination small: các nút chuyển trang. */
+.dashboard-pagination small {
+  color: #8593a1;
+  font-size: 11px;
+}
+
+/* Áp dụng cho .dashboard-pagination .page-link: các nút chuyển trang. */
+.dashboard-pagination .page-link {
+  color: var(--blue);
+  border-color: #dfe7ef;
+}
+
+/* Áp dụng cho .dashboard-pagination .page-item.active .page-link: các nút chuyển trang. */
+.dashboard-pagination .page-item.active .page-link {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}

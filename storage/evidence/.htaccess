@@ -1,0 +1,2 @@
+# Minh chứng khiếu nại chỉ được truy xuất qua luồng kiểm tra quyền trong ứng dụng, không tải trực tiếp từ URL.
+Require all denied

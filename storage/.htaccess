@@ -1,0 +1,2 @@
+# Thư mục storage giữ tệp tải lên và log; chặn truy cập trực tiếp để ứng dụng kiểm tra quyền trước khi phục vụ tệp.
+Require all denied

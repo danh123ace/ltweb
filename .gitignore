@@ -1,0 +1,5 @@
+/config/.env
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/evidence/*
+!/storage/evidence/.htaccess

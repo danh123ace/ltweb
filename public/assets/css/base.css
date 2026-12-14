@@ -1,0 +1,492 @@
+/* public/assets chứa tài nguyên giao diện công khai (CSS, JS, hình ảnh, thư viện); thư mục css chứa kiểu dáng website. */
+/* File này định nghĩa màu sắc, kiểu chữ, header, hero và thành phần nền dùng chung. */
+
+/* Áp dụng cho :root: biến màu và giá trị giao diện dùng chung. */
+:root {
+  --navy: #12345a;
+  --blue: #1769aa;
+  --blue-dark: #10568f;
+  --ink: #1d2b3a;
+  --muted: #6c7b8a;
+  --line: #dfe7ef;
+  --pale: #f3f7fb;
+}
+
+/* Áp dụng cho *: quy tắc box-sizing cho mọi phần tử. */
+* {
+  box-sizing: border-box;
+}
+
+/* Áp dụng cho body: nền, màu chữ và kiểu chữ toàn trang. */
+body {
+  margin: 0;
+  background: #f4f7fa;
+  color: var(--ink);
+  font-family: system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size: 15px;
+}
+
+/* Áp dụng cho .site-header: thành phần .site-header trên giao diện website. */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e4eaf0;
+}
+
+/* Áp dụng cho .header-inner: thành phần .header-inner trên giao diện website. */
+.header-inner {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Áp dụng cho .brand: liên kết logo và tên website. */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--navy);
+  text-decoration: none;
+}
+
+/* Áp dụng cho .brand-mark: ô biểu tượng GT của thương hiệu. */
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--navy);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .04em;
+}
+
+/* Áp dụng cho .brand strong,.brand small: liên kết logo và tên website. */
+.brand strong,.brand small {
+  display: block;
+}
+
+/* Áp dụng cho .brand strong: liên kết logo và tên website. */
+.brand strong {
+  font-size: 13px;
+  letter-spacing: .055em;
+}
+
+/* Áp dụng cho .brand small: liên kết logo và tên website. */
+.brand small {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+/* Áp dụng cho .header-note: thành phần .header-note trên giao diện website. */
+.header-note {
+  font-size: 13px;
+  color: #65788a;
+}
+
+/* Áp dụng cho .hero: khối banner đầu trang và tiêu đề trang. */
+.hero {
+  background: linear-gradient(112deg,#12345a,#1769aa);
+  color: #fff;
+  padding: 48px 0 77px;
+}
+
+/* Áp dụng cho .hero-content: khối banner đầu trang và tiêu đề trang. */
+.hero-content {
+  max-width: 960px;
+}
+
+/* Áp dụng cho .eyebrow: nhãn nhỏ phía trên tiêu đề. */
+.eyebrow {
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .13em;
+  color: #75b8ed;
+}
+
+/* Áp dụng cho .hero h1: khối banner đầu trang và tiêu đề trang. */
+.hero h1 {
+  font-size: clamp(25px,4vw,34px);
+  font-weight: 700;
+  letter-spacing: -.025em;
+  margin: 10px 0;
+}
+
+/* Áp dụng cho .hero p: khối banner đầu trang và tiêu đề trang. */
+.hero p {
+  margin: 0;
+  color: #d6e4f1;
+  font-size: 15px;
+}
+
+/* Áp dụng cho .content-wrap: thành phần .content-wrap trên giao diện website. */
+.content-wrap {
+  max-width: 1000px;
+  margin-top: -37px;
+  position: relative;
+  padding-bottom: 40px;
+}
+
+/* Áp dụng cho .search-card: thẻ bao quanh form tra cứu. */
+.search-card {
+  background: #fff;
+  border: 1px solid #e0e7ee;
+  border-radius: 12px;
+  padding: 25px 28px 20px;
+  box-shadow: 0 8px 26px #193b5d12;
+}
+
+/* Áp dụng cho .section-heading: tiêu đề một khu vực nội dung. */
+.section-heading {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  margin-bottom: 23px;
+}
+
+/* Áp dụng cho .heading-icon: biểu tượng cạnh tiêu đề khu vực. */
+.heading-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #eaf3fb;
+  color: var(--blue);
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+/* Áp dụng cho .section-heading h2,.results-title h2: tiêu đề một khu vực nội dung. */
+.section-heading h2,.results-title h2 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+/* Áp dụng cho .section-heading p: tiêu đề một khu vực nội dung. */
+.section-heading p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Áp dụng cho .form-label: nhãn và trường nhập liệu của biểu mẫu. */
+.form-label {
+  font-weight: 650;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+/* Áp dụng cho .required: thành phần .required trên giao diện website. */
+.required {
+  color: #d33;
+}
+
+/* Áp dụng cho .form-control,.form-select: nhãn và trường nhập liệu của biểu mẫu. */
+.form-control,.form-select {
+  min-height: 46px;
+  border-color: #d7e0e9;
+  font-size: 14px;
+}
+
+/* Áp dụng cho .form-control:focus,.form-select:focus: nhãn và trường nhập liệu của biểu mẫu. */
+.form-control:focus,.form-select:focus {
+  border-color: #72a9d3;
+  box-shadow: 0 0 0 .2rem #1769aa20;
+}
+
+/* Áp dụng cho .search-button: nút thực hiện tra cứu. */
+.search-button {
+  height: 46px;
+  background: var(--blue);
+  border-color: var(--blue);
+  font-weight: 650;
+}
+
+/* Áp dụng cho .search-button:hover: nút thực hiện tra cứu. */
+.search-button:hover {
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
+}
+
+/* Áp dụng cho .search-button span: nút thực hiện tra cứu. */
+.search-button span {
+  font-size: 18px;
+  margin-left: 7px;
+}
+
+/* Áp dụng cho .privacy-note: dòng ghi chú dưới form tra cứu. */
+.privacy-note {
+  font-size: 12px;
+  color: #778694;
+  margin-top: 17px;
+}
+
+/* Áp dụng cho .privacy-note span: dòng ghi chú dưới form tra cứu. */
+.privacy-note span {
+  color: var(--blue);
+  margin-right: 5px;
+}
+
+/* Áp dụng cho .results-section: thành phần .results-section trên giao diện website. */
+.results-section {
+  margin-top: 27px;
+}
+
+/* Áp dụng cho .empty-state: trạng thái không có kết quả. */
+.empty-state {
+  text-align: center;
+  padding: 32px 15px;
+  color: var(--muted);
+}
+
+/* Áp dụng cho .empty-icon: trạng thái không có kết quả. */
+.empty-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e9f1f8;
+  color: var(--blue);
+  font-size: 30px;
+}
+
+/* Áp dụng cho .empty-state h2: trạng thái không có kết quả. */
+.empty-state h2 {
+  font-size: 16px;
+  color: #34485c;
+  font-weight: 700;
+}
+
+/* Áp dụng cho .empty-state p: trạng thái không có kết quả. */
+.empty-state p {
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Áp dụng cho .result-alert: bảng và thông tin kết quả vi phạm. */
+.result-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  border: 1px solid #b8e4c8;
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+
+/* Áp dụng cho .success-check: khung thông báo tra cứu thành công. */
+.success-check {
+  width: 27px;
+  height: 27px;
+  flex: none;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #d2f1dd;
+  color: #168044;
+  font-weight: 800;
+}
+
+/* Áp dụng cho .result-alert strong: bảng và thông tin kết quả vi phạm. */
+.result-alert strong {
+  display: block;
+  color: #17663b;
+  margin: 2px 0 4px;
+}
+
+/* Áp dụng cho .result-alert p: bảng và thông tin kết quả vi phạm. */
+.result-alert p {
+  margin: 0;
+  color: #397451;
+  font-size: 14px;
+}
+
+/* Áp dụng cho .results-title: thành phần .results-title trên giao diện website. */
+.results-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 13px;
+}
+
+/* Áp dụng cho .results-title h2: thành phần .results-title h2 trên giao diện website. */
+.results-title h2 {
+  margin-top: 5px;
+}
+
+/* Áp dụng cho .results-title .eyebrow: nhãn nhỏ phía trên tiêu đề. */
+.results-title .eyebrow {
+  color: var(--blue);
+}
+
+/* Áp dụng cho .result-count: bảng và thông tin kết quả vi phạm. */
+.result-count {
+  background: #e8f2fa;
+  color: #145b91;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* Áp dụng cho .result-table-wrap: bảng và thông tin kết quả vi phạm. */
+.result-table-wrap {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Áp dụng cho .table: bảng dữ liệu. */
+.table {
+  font-size: 13px;
+}
+
+/* Áp dụng cho .table thead th: bảng dữ liệu. */
+.table thead th {
+  background: #f0f5f9;
+  color: #4b6074;
+  font-weight: 650;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line);
+  padding: 13px;
+}
+
+/* Áp dụng cho .table tbody td: bảng dữ liệu. */
+.table tbody td {
+  padding: 14px 13px;
+  border-color: #edf1f5;
+}
+
+/* Áp dụng cho .plate-cell: bảng và thông tin kết quả vi phạm. */
+.plate-cell {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Áp dụng cho .plate-cell small: bảng và thông tin kết quả vi phạm. */
+.plate-cell small {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+  margin-top: 3px;
+}
+
+/* Áp dụng cho .status-badge: nhãn trạng thái xử lý hoặc thanh toán. */
+.status-badge {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+/* Áp dụng cho .status-done: nhãn trạng thái xử lý hoặc thanh toán. */
+.status-done {
+  color: #17673b;
+  background: #e2f4e8;
+}
+
+/* Áp dụng cho .status-pending: nhãn trạng thái xử lý hoặc thanh toán. */
+.status-pending {
+  color: #94620b;
+  background: #fff2d5;
+}
+
+/* Áp dụng cho .result-footnote: bảng và thông tin kết quả vi phạm. */
+.result-footnote {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 10px 2px;
+}
+
+/* Áp dụng cho .site-footer: chân trang và liên kết cuối trang. */
+.site-footer {
+  border-top: 1px solid #e2e8ee;
+  padding: 20px 0;
+  background: #fff;
+  color: #768493;
+  font-size: 12px;
+}
+
+/* Áp dụng cho .site-footer span: chân trang và liên kết cuối trang. */
+.site-footer span {
+  padding: 0 5px;
+  color: #b2bdc7;
+}
+
+@media(max-width:575.98px) {
+/* Áp dụng cho .header-inner: thành phần .header-inner trên giao diện website. */
+  .header-inner {
+    height: 66px;
+  }
+
+/* Áp dụng cho .header-note: thành phần .header-note trên giao diện website. */
+  .header-note {
+    display: none;
+  }
+
+/* Áp dụng cho .brand-mark: ô biểu tượng GT của thương hiệu. */
+  .brand-mark {
+    width: 38px;
+    height: 38px;
+  }
+
+/* Áp dụng cho .brand strong: liên kết logo và tên website. */
+  .brand strong {
+    font-size: 11px;
+  }
+
+/* Áp dụng cho .hero: khối banner đầu trang và tiêu đề trang. */
+  .hero {
+    padding: 37px 0 65px;
+  }
+
+/* Áp dụng cho .hero p: khối banner đầu trang và tiêu đề trang. */
+  .hero p {
+    font-size: 14px;
+  }
+
+/* Áp dụng cho .content-wrap: thành phần .content-wrap trên giao diện website. */
+  .content-wrap {
+    margin-top: -30px;
+  }
+
+/* Áp dụng cho .search-card: thẻ bao quanh form tra cứu. */
+  .search-card {
+    padding: 20px 17px 17px;
+  }
+
+/* Áp dụng cho .section-heading: tiêu đề một khu vực nội dung. */
+  .section-heading {
+    margin-bottom: 19px;
+  }
+
+/* Áp dụng cho .results-section: thành phần .results-section trên giao diện website. */
+  .results-section {
+    margin-top: 20px;
+  }
+
+/* Áp dụng cho .results-title: thành phần .results-title trên giao diện website. */
+  .results-title {
+    align-items: center;
+  }
+
+/* Áp dụng cho .site-footer: chân trang và liên kết cuối trang. */
+  .site-footer {
+    text-align: center;
+  }
+
+/* Áp dụng cho .table: bảng dữ liệu. */
+  .table {
+    min-width: 720px;
+  }
+
+}

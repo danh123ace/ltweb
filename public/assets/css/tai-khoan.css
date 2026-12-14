@@ -1,0 +1,271 @@
+/* Trang đăng nhập và hồ sơ User: vi phạm, khiếu nại và thanh toán. */
+
+/* Khu vực đăng nhập, hồ sơ User và quản trị Admin. */
+/* Áp dụng cho .nav-logout: nút đăng xuất. */
+.nav-logout {
+  display: inline-flex;
+  margin: 0;
+}
+
+/* Áp dụng cho .nav-logout button: nút đăng xuất. */
+.nav-logout button {
+  border: 0;
+  background: transparent;
+  padding: 8px 10px;
+  color: #a33b37;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+/* Áp dụng cho .account-menu: cụm tài khoản đăng nhập trên header. */
+.account-menu {
+  margin-left: 10px;
+  flex: none;
+}
+
+/* Áp dụng cho .account-menu-trigger: cụm tài khoản đăng nhập trên header. */
+.account-menu-trigger {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 4px 2px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+}
+
+/* Áp dụng cho .account-avatar: avatar chữ cái đầu của tài khoản. */
+.account-avatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 50%;
+  background: #e5f0ff;
+  color: #1769aa;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+/* Áp dụng cho .account-identity: tên đăng nhập và vai trò trong menu tài khoản. */
+.account-identity {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+
+/* Áp dụng cho .account-identity strong: tên đăng nhập và vai trò trong menu tài khoản. */
+.account-identity strong {
+  max-width: 145px;
+  overflow: hidden;
+  color: #26384b;
+  font-size: 12px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Áp dụng cho .account-identity small: tên đăng nhập và vai trò trong menu tài khoản. */
+.account-identity small {
+  color: #8996a3;
+  font-size: 10px;
+}
+
+/* Áp dụng cho .account-caret: mũi tên mở menu tài khoản. */
+.account-caret {
+  width: 0;
+  height: 0;
+  margin-left: 2px;
+  border-top: 4px solid #526274;
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+}
+
+/* Áp dụng cho .account-dropdown: menu xổ xuống của tài khoản và nút đăng xuất. */
+.account-dropdown {
+  min-width: 190px;
+  padding: 7px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px #193b5d1c;
+}
+
+/* Áp dụng cho .account-dropdown-heading: menu xổ xuống của tài khoản và nút đăng xuất. */
+.account-dropdown-heading {
+  display: grid;
+  gap: 2px;
+  padding: 9px 10px 11px;
+  border-bottom: 1px solid #edf1f4;
+}
+
+/* Áp dụng cho .account-dropdown-heading strong: menu xổ xuống của tài khoản và nút đăng xuất. */
+.account-dropdown-heading strong {
+  color: #26384b;
+  font-size: 12px;
+}
+
+/* Áp dụng cho .account-dropdown-heading small: menu xổ xuống của tài khoản và nút đăng xuất. */
+.account-dropdown-heading small {
+  color: #8996a3;
+  font-size: 10px;
+}
+
+/* Áp dụng cho .account-dropdown .account-logout: menu xổ xuống của tài khoản và nút đăng xuất. */
+.account-dropdown .account-logout {
+  margin-top: 5px;
+  border-radius: 6px;
+  color: #a33b37;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* Áp dụng cho .account-dropdown .account-logout:hover: menu xổ xuống của tài khoản và nút đăng xuất. */
+.account-dropdown .account-logout:hover {
+  background: #fff2f1;
+  color: #922e2b;
+}
+
+/* Áp dụng cho .auth-card: thành phần .auth-card trên giao diện website. */
+.auth-card {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* Áp dụng cho .case-card: thẻ hồ sơ vi phạm và thao tác xử lý. */
+.case-card {
+  padding: 21px;
+}
+
+/* Áp dụng cho .case-heading: thẻ hồ sơ vi phạm và thao tác xử lý. */
+.case-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+/* Áp dụng cho .case-heading h2,.case-heading h3: thẻ hồ sơ vi phạm và thao tác xử lý. */
+.case-heading h2,.case-heading h3 {
+  margin: 5px 0 0;
+  color: var(--navy);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Áp dụng cho .case-meta: thẻ hồ sơ vi phạm và thao tác xử lý. */
+.case-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  color: #53677b;
+  font-size: 13px;
+}
+
+/* Áp dụng cho .amount-summary: thành phần .amount-summary trên giao diện website. */
+.amount-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 20px;
+  margin: 16px 0;
+  padding: 13px;
+  border-radius: 8px;
+  background: #f3f7fb;
+  color: #4b6074;
+  font-size: 13px;
+}
+
+/* Áp dụng cho .amount-summary strong: thành phần .amount-summary strong trên giao diện website. */
+.amount-summary strong {
+  color: var(--navy);
+}
+
+/* Áp dụng cho .case-actions: thẻ hồ sơ vi phạm và thao tác xử lý. */
+.case-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 10px;
+}
+
+/* Áp dụng cho .complaint-detail: nội dung khiếu nại và phản hồi. */
+.complaint-detail {
+  margin: 12px 0;
+  padding: 12px;
+  border-left: 3px solid #d5a34e;
+  background: #fffaf0;
+  color: #4c5a67;
+  font-size: 13px;
+}
+
+/* Áp dụng cho .complaint-detail p: nội dung khiếu nại và phản hồi. */
+.complaint-detail p {
+  margin: 5px 0;
+  white-space: pre-wrap;
+}
+
+/* Áp dụng cho .status-neutral: nhãn trạng thái xử lý hoặc thanh toán. */
+.status-neutral {
+  color: #40566b;
+  background: #eaf0f5;
+}
+
+/* Áp dụng cho .admin-filter: thành phần .admin-filter trên giao diện website. */
+.admin-filter {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  max-width: 440px;
+  margin-top: 16px;
+}
+
+/* Áp dụng cho .admin-filter .form-select: nhãn và trường nhập liệu của biểu mẫu. */
+.admin-filter .form-select {
+  max-width: 230px;
+}
+
+/* Áp dụng cho .review-form: thành phần .review-form trên giao diện website. */
+.review-form {
+  margin-top: 15px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+@media(max-width:575.98px) {
+/* Áp dụng cho .case-card: thẻ hồ sơ vi phạm và thao tác xử lý. */
+  .case-card {
+    padding: 17px;
+  }
+
+/* Áp dụng cho .case-heading: thẻ hồ sơ vi phạm và thao tác xử lý. */
+  .case-heading {
+    flex-direction: column;
+  }
+
+/* Áp dụng cho .case-meta: thẻ hồ sơ vi phạm và thao tác xử lý. */
+  .case-meta {
+    display: grid;
+    gap: 7px;
+  }
+
+/* Áp dụng cho .amount-summary: thành phần .amount-summary trên giao diện website. */
+  .amount-summary {
+    display: grid;
+    gap: 7px;
+  }
+
+/* Áp dụng cho .admin-filter: thành phần .admin-filter trên giao diện website. */
+  .admin-filter {
+    flex-wrap: wrap;
+  }
+
+/* Áp dụng cho .admin-filter .form-select: nhãn và trường nhập liệu của biểu mẫu. */
+  .admin-filter .form-select {
+    flex: 1;
+    max-width: none;
+  }
+
+}

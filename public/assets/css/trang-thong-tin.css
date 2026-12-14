@@ -1,0 +1,319 @@
+/* Trang thông tin công khai: mức phạt, liên hệ, nội dung chung và footer. */
+
+/* Điều hướng và các trang thông tin. */
+/* Áp dụng cho .header-inner: thành phần .header-inner trên giao diện website. */
+.header-inner {
+  height: auto;
+  min-height: 76px;
+  gap: 14px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* Áp dụng cho .main-nav: các liên kết điều hướng đầu trang. */
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+/* Áp dụng cho .main-nav a: các liên kết điều hướng đầu trang. */
+.main-nav a {
+  padding: 8px 10px;
+  border-radius: 7px;
+  color: #53677b;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+/* Áp dụng cho .main-nav a:hover,.main-nav a.active: các liên kết điều hướng đầu trang. */
+.main-nav a:hover,.main-nav a.active {
+  background: #eaf3fb;
+  color: var(--blue);
+}
+
+/* Áp dụng cho .hero h1: khối banner đầu trang và tiêu đề trang. */
+.hero h1 {
+  max-width: 900px;
+}
+
+/* Áp dụng cho .page-content: thẻ và phần nội dung của trang thông tin. */
+.page-content {
+  padding-bottom: 48px;
+}
+
+/* Áp dụng cho .info-card: thẻ và phần nội dung của trang thông tin. */
+.info-card {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px #193b5d0a;
+}
+
+/* Áp dụng cho .info-card h2: thẻ và phần nội dung của trang thông tin. */
+.info-card h2 {
+  margin: 7px 0 10px;
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* Áp dụng cho .info-card h3: thẻ và phần nội dung của trang thông tin. */
+.info-card h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* Áp dụng cho .info-card p: thẻ và phần nội dung của trang thông tin. */
+.info-card p {
+  color: #53677b;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* Áp dụng cho .page-kicker: thẻ và phần nội dung của trang thông tin. */
+.page-kicker {
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+
+/* Áp dụng cho .notice-card: danh mục lỗi, mức phạt hoặc giải thích trạng thái. */
+.notice-card {
+  padding: 14px 16px;
+  border: 1px solid #f1d9ad;
+  border-radius: 9px;
+  background: #fff9ec;
+  color: #765723;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+/* Áp dụng cho .fines-table: danh mục lỗi, mức phạt hoặc giải thích trạng thái. */
+.fines-table {
+  min-width: 850px;
+}
+
+/* Áp dụng cho .fines-table td,.fines-table th: danh mục lỗi, mức phạt hoặc giải thích trạng thái. */
+.fines-table td,.fines-table th {
+  vertical-align: top;
+}
+
+/* Áp dụng cho .fine-name: danh mục lỗi, mức phạt hoặc giải thích trạng thái. */
+.fine-name {
+  font-weight: 650;
+  color: #253b50;
+  min-width: 190px;
+}
+
+/* Áp dụng cho .contact-card: thông tin liên hệ. */
+.contact-card {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* Áp dụng cho .contact-card .heading-icon: biểu tượng cạnh tiêu đề khu vực. */
+.contact-card .heading-icon {
+  margin-bottom: 12px;
+}
+
+/* Áp dụng cho .contact-card p: thông tin liên hệ. */
+.contact-card p {
+  margin-bottom: 16px;
+}
+
+/* Áp dụng cho .contact-details: thông tin liên hệ. */
+.contact-details {
+  display: grid;
+  gap: 11px;
+  margin-top: 22px;
+}
+
+/* Áp dụng cho .contact-detail: thông tin liên hệ. */
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fbfdff;
+}
+
+/* Áp dụng cho .contact-detail-icon: thông tin liên hệ. */
+.contact-detail-icon {
+  width: 35px;
+  height: 35px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #eaf3fb;
+  color: var(--blue);
+  font-size: 17px;
+}
+
+/* Áp dụng cho .contact-detail strong,.contact-detail a,.contact-detail div>span: thông tin liên hệ. */
+.contact-detail strong,.contact-detail a,.contact-detail div>span {
+  display: block;
+}
+
+/* Áp dụng cho .contact-detail strong: thông tin liên hệ. */
+.contact-detail strong {
+  margin-bottom: 3px;
+  color: #66798b;
+  font-size: 11px;
+}
+
+/* Áp dụng cho .contact-detail a,.contact-detail div>span: thông tin liên hệ. */
+.contact-detail a,.contact-detail div>span {
+  color: var(--navy);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+/* Áp dụng cho .contact-detail a:hover: thông tin liên hệ. */
+.contact-detail a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+@media(max-width:991.98px) {
+/* Áp dụng cho .header-inner: thành phần .header-inner trên giao diện website. */
+  .header-inner {
+    justify-content: center;
+  }
+
+/* Áp dụng cho .main-nav: các liên kết điều hướng đầu trang. */
+  .main-nav {
+    justify-content: center;
+  }
+
+}
+
+@media(max-width:575.98px) {
+/* Áp dụng cho .header-inner: thành phần .header-inner trên giao diện website. */
+  .header-inner {
+    gap: 8px;
+  }
+
+/* Áp dụng cho .main-nav: các liên kết điều hướng đầu trang. */
+  .main-nav {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 3px;
+  }
+
+/* Áp dụng cho .main-nav a: các liên kết điều hướng đầu trang. */
+  .main-nav a {
+    padding: 7px 9px;
+  }
+
+/* Áp dụng cho .info-card: thẻ và phần nội dung của trang thông tin. */
+  .info-card {
+    padding: 19px;
+  }
+
+/* Áp dụng cho .info-card h2: thẻ và phần nội dung của trang thông tin. */
+  .info-card h2 {
+    font-size: 19px;
+  }
+
+}
+
+/* Các trang thông tin đặt nội dung dưới hero, không chồng lên nền xanh. */
+/* Áp dụng cho .page-content: thẻ và phần nội dung của trang thông tin. */
+.page-content {
+  margin-top: 24px;
+}
+
+/* Áp dụng cho .footer-inner: chân trang và liên kết cuối trang. */
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* Áp dụng cho .footer-nav: chân trang và liên kết cuối trang. */
+.footer-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Áp dụng cho .footer-nav a: chân trang và liên kết cuối trang. */
+.footer-nav a {
+  color: #53677b;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* Áp dụng cho .footer-nav a:hover: chân trang và liên kết cuối trang. */
+.footer-nav a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+@media(max-width:575.98px) {
+/* Áp dụng cho .footer-inner: chân trang và liên kết cuối trang. */
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+/* Áp dụng cho .footer-nav: chân trang và liên kết cuối trang. */
+  .footer-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+
+}
+
+/* Áp dụng cho .status-explanation-grid: danh mục lỗi, mức phạt hoặc giải thích trạng thái. */
+.status-explanation-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+/* Áp dụng cho .status-explanation: danh mục lỗi, mức phạt hoặc giải thích trạng thái. */
+.status-explanation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fbfdff;
+}
+
+/* Áp dụng cho .status-explanation p: danh mục lỗi, mức phạt hoặc giải thích trạng thái. */
+.status-explanation p {
+  margin: 0;
+  color: #53677b;
+  line-height: 1.6;
+}
+
+@media(max-width:575.98px) {
+/* Áp dụng cho .status-explanation-grid: danh mục lỗi, mức phạt hoặc giải thích trạng thái. */
+  .status-explanation-grid {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+}
+/* Các trang thông tin công khai: giới thiệu, mức phạt, liên hệ, nội dung và footer. */

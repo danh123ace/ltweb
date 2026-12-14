@@ -1,0 +1,2 @@
+# Bảo vệ mã nguồn nội bộ trong app khỏi bị truy cập trực tiếp qua trình duyệt.
+Require all denied
